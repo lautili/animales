@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>TABLA DE ANIMALES: </h1>
+    <table>
+        <thead>
+            <th>ID</th>
+            <th>NOMBRE</th>
+            <th>ESPECIE</th>
+            <th>FAMILIA</th>
+            <th>ORDEN</th>
+            <th>CLASE</th>
+            <th>PESO (promedio)</th>
+        </thead>
+        <tbody id="data" onclick="handleClick(event)">
+        </tbody>
+    </table>
+    <form onsubmit="handleSubmit(event)">
+        <input type="text" name="nombre" id="name" placeholder="Nombre">
+        <input type="text" name="especie" id="especie" placeholder="Especie">
+        <input type="text" name="familia" id="familia" placeholder="Familia">
+        <input type="text" name="orden" id="orden" placeholder="Orden">
+        <input type="text" name="clase" id="clase" placeholder="Clase">
+        <input type="text" name="peso" id="peso" placeholder="Peso">
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+<script src="main.js"></script>
+</html>
